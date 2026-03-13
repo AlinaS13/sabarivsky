@@ -1,7 +1,7 @@
 @import "../../sass/mixins";
 @import "../../sass/variables";
 .servicesWrp {
-  margin-bottom: 20px;
+  margin-bottom: 50px;
   @media screen and (min-width: $breakpoint-tablet) {
     margin-bottom: 76px;
   }
@@ -13,48 +13,46 @@
   margin-right: 16px;
   margin-left: 16px;
   margin-bottom: 20px;
+  padding: 26px;
+  border-radius: 32px;
+  background: linear-gradient(180deg, rgba(10, 21, 37, 0.88), rgba(7, 15, 26, 0.76));
+  border: 1px solid rgba(181, 197, 214, 0.12);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.2);
+  @media screen and (max-width: 767px) {
+    margin-right: 12px;
+    margin-left: 12px;
+    margin-bottom: 44px;
+    padding: 18px;
+    border-radius: 24px;
+  }
   @media screen and (min-width: $breakpoint-tablet) {
     margin-right: 32px;
     margin-left: 32px;
     min-height: 398px;
     margin-bottom: 76px;
+    padding: 34px;
   }
   @media screen and (min-width: $breakpoint-desktop) {
     margin-right: 128px;
     margin-left: 128px;
     min-height: 439px;
     margin-bottom: 88px;
+    padding: 42px;
   }
 }
 
-.servicesPreTitle {
-  color: $secondaryTextColor;
-  font-family: Montserrat;
-  font-size: 10px;
-  font-weight: 500;
-  line-height: 12px;
-  text-transform: uppercase;
-  margin-bottom: 6px;
-  @media screen and (min-width: $breakpoint-tablet) {
-    font-size: 14px;
-    line-height: 18px;
-  }
-  @media screen and (min-width: $breakpoint-desktop) {
-  }
-}
 .servicesTitle {
   color: $mainTextColor;
-  font-family: Montserrat;
-  font-size: 20px;
-  font-weight: 700;
-  line-height: 24px;
-  margin-bottom: 40px;
-  @media screen and (min-width: $breakpoint-tablet) {
-    font-size: 40px;
-    line-height: 44px;
-  }
+  margin-bottom: 16px;
   @media screen and (min-width: $breakpoint-desktop) {
-    margin-bottom: 64px;
+    margin-bottom: 18px;
+  }
+}
+
+.servicesIntro {
+  margin-bottom: 34px;
+  @media screen and (max-width: 767px) {
+    margin-bottom: 22px;
   }
 }
 
@@ -63,56 +61,75 @@
   justify-content: center;
 }
 .servicesList {
+  display: grid;
+  gap: 18px;
+  width: 100%;
   @media screen and (min-width: $breakpoint-tablet) {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: baseline;
-    gap: 32px;
-    margin-bottom: 24px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
   }
   @media screen and (min-width: $breakpoint-desktop) {
-    justify-content: center;
-    align-items: baseline;
-    flex-wrap: wrap;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 .servicesItem {
   position: relative;
-  background: rgba(70, 74, 79, 0.515);
-  height: 132px;
-  border-radius: 16px;
-  margin-bottom: 40px;
-  &:nth-last-of-type(1) {
-    margin-bottom: 0;
+  display: flex;
+  gap: 16px;
+  min-height: 188px;
+  padding: 28px 22px 24px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 24px;
+  border: 1px solid rgba(181, 197, 214, 0.12);
+  overflow: hidden;
+  transition:
+    transform 280ms ease,
+    border-color 280ms ease,
+    box-shadow 280ms ease,
+    background-color 280ms ease;
+  &:hover,
+  &:focus-within {
+    transform: translateY(-6px);
+    border-color: rgba(223, 255, 0, 0.32);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+    background: rgba(255, 255, 255, 0.065);
   }
-  @media screen and (min-width: $breakpoint-tablet) {
-    width: calc((100% - 60px) / 2);
-    margin-bottom: 0px;
-  }
-  @media screen and (min-width: $breakpoint-desktop) {
-    width: calc((100% - 65px) / 3);
+  @media screen and (max-width: 767px) {
+    min-height: auto;
+    gap: 12px;
+    padding: 18px 16px;
+    border-radius: 18px;
   }
 }
 .chekImg {
-  position: absolute;
-  left: 50%;
-  bottom: 60%;
-  transform: translate(-50%, -50%);
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  @media screen and (max-width: 767px) {
+    width: 28px;
+    height: 28px;
+  }
 }
 .servicesText {
-  padding-top: 40px;
-  text-align: center;
+  margin-bottom: 12px;
   color: $mainTextColor;
-  font-size: 14px;
-  font-weight: 600;
-  line-height: 20px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+  @media screen and (max-width: 767px) {
+    font-size: 16px;
+    line-height: 20px;
+    margin-bottom: 8px;
+  }
 }
 
 .servicesDescription {
-  text-align: center;
-  color: $mainTextColor;
-  font-size: 12px;
+  color: $secondaryTextColor;
+  font-size: 14px;
   font-weight: 400;
-  line-height: 16px;
+  line-height: 22px;
+  @media screen and (max-width: 767px) {
+    font-size: 13px;
+    line-height: 19px;
+  }
 }

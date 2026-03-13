@@ -8,6 +8,7 @@ export default function AutoPlaySilentVideo(props) {
   return (
     <video
       id="video-main"
+      className={props.className}
       ref={videoRef}
       width="100%"
       loop

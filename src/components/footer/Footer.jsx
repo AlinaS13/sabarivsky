@@ -6,8 +6,14 @@ import FaceBookSvg from "../../assets/svg/footer/Facebook";
 
 export const Footer = () => {
   return (
-    <footer className={style.footerContainer} id="contacts">
-      <img className={style.logo} src={logo} />
+    <footer className={style.footerContainer} id="contacts" data-reveal>
+      <div className={style.footerBrand}>
+        <img className={style.logo} src={logo} alt="СТО Сабарівський" />
+        <p className={style.footerLead}>
+          Комплексний автосервіс із фокусом на якість, темп і результат, який
+          видно з першого погляду.
+        </p>
+      </div>
       <div className={style.contentContainer}>
         <div>
           <div>

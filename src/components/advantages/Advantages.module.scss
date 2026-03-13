@@ -4,49 +4,32 @@
 .advantagesContainer {
   margin-right: 16px;
   margin-left: 16px;
-  margin-bottom: 20px;
+  margin-bottom: 50px;
+  padding: 26px;
+  border-radius: 32px;
+  background: linear-gradient(180deg, rgba(10, 20, 35, 0.88), rgba(8, 16, 28, 0.74));
+  border: 1px solid rgba(181, 197, 214, 0.12);
   @media screen and (min-width: $breakpoint-tablet) {
     margin-right: 32px;
     margin-left: 32px;
     min-height: 398px;
     margin-bottom: 76px;
+    padding: 34px;
   }
   @media screen and (min-width: $breakpoint-desktop) {
     margin-right: 128px;
     margin-left: 128px;
     min-height: 439px;
     margin-bottom: 88px;
+    padding: 42px;
   }
 }
 
-.advantagesPreTitle {
-  color: $secondaryTextColor;
-  font-family: Montserrat;
-  font-size: 10px;
-  font-weight: 500;
-  line-height: 12px;
-  text-transform: uppercase;
-  margin-bottom: 6px;
-  @media screen and (min-width: $breakpoint-tablet) {
-    font-size: 14px;
-    line-height: 18px;
-  }
-  @media screen and (min-width: $breakpoint-desktop) {
-  }
-}
 .advantagesTitle {
   color: $mainTextColor;
-  font-family: Montserrat;
-  font-size: 20px;
-  font-weight: 700;
-  line-height: 24px;
-  margin-bottom: 40px;
-  @media screen and (min-width: $breakpoint-tablet) {
-    font-size: 40px;
-    line-height: 44px;
-  }
+  margin-bottom: 32px;
   @media screen and (min-width: $breakpoint-desktop) {
-    margin-bottom: 64px;
+    margin-bottom: 40px;
   }
 }
 
@@ -59,21 +42,29 @@
   }
 }
 .advantagesList {
-  display: flex;
-  justify-content: space-around;
-  align-items: baseline;
-  overflow: hidden;
-  flex-wrap: wrap;
-  gap: 9px;
+  display: grid;
+  gap: 18px;
+  width: 100%;
   @media screen and (min-width: $breakpoint-tablet) {
-    margin-bottom: 24px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  @media screen and (min-width: $breakpoint-desktop) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 .advantagesItem {
-  width: calc((100% - 60px) / 2);
-  margin-bottom: 55px;
-  @media screen and (min-width: $breakpoint-tablet) {
-    width: calc((100% - 60px) / 3);
+  padding: 24px 20px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(181, 197, 214, 0.12);
+  transition:
+    transform 260ms ease,
+    border-color 260ms ease,
+    box-shadow 260ms ease;
+  &:hover {
+    transform: translateY(-6px);
+    border-color: rgba(223, 255, 0, 0.32);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.2);
   }
 }
 
@@ -82,9 +73,9 @@
   font-family: Montserrat;
   text-transform: uppercase;
   overflow-wrap: break-word;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 700;
-  line-height: 16px;
+  line-height: 22px;
   margin-bottom: 12px;
   @media screen and (min-width: $breakpoint-tablet) {
     font-size: 16px;
@@ -96,18 +87,16 @@
 }
 
 .advantagesDescription {
-  color: $secondaryTextColor;
+  color: #d3dceb;
   font-family: Montserrat;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 400;
-  line-height: 12px;
-  @media screen and (min-width: $breakpoint-tablet) {
-    font-size: 14px;
-    line-height: 18px;
-  }
+  line-height: 22px;
 }
 .advantagesItemImg {
   margin-bottom: 20px;
+  width: 54px;
+  height: 54px;
   @media screen and (min-width: $breakpoint-tablet) {
     width: 72px;
     height: 72px;

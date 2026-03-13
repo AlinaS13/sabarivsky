@@ -16,9 +16,17 @@ import { ContactUsForm } from "../contactUsForm/ContactUsForm";
 
 export const CarFromUSA = () => {
   return (
-    <section className={style.carContainer} id="car">
-      <p className={style.carPreTitle}>пригон автомобілів/</p>
-      <h2 className={style.carTitle}>Авто з США під ключ</h2>
+    <section className={style.carContainer} id="car" data-reveal>
+      <div className={style.carHeading}>
+        <span className="section-chip">Пригон автомобілів</span>
+        <h2 className={`${style.carTitle} section-title`}>
+          Авто з США під ключ
+        </h2>
+        <p className={`${style.carIntro} section-copy`}>
+          Беремо на себе весь маршрут: від підбору лоту й аналізу історії до
+          доставки, митного оформлення та підготовки авто до дороги в Україні.
+        </p>
+      </div>
       <div className={style.advantagesListWrp}>
         <ul className={style.advantagesList}>
           <li className={style.advantagesItem}>
@@ -120,7 +128,7 @@ export const CarFromUSA = () => {
           </li>
         </ul>
       </div>
-      <div style={{ marginBottom: "64px" }}>
+      <div className={style.auctionSection}>
         <h2 className={style.auctionTitle}>Аукціони на яких ми купуємо авто</h2>
         <ul className={style.auctionList}>
           <li>
@@ -141,30 +149,28 @@ export const CarFromUSA = () => {
         </ul>
       </div>
       <div className={style.contactContainer}>
-        <div>
+        <div className={style.contactCard}>
           <h2>Зателефонуйте нам та отримайте детальну консультацію</h2>
           <div className={style.carMobileTelWrp}>
             <div className={style.carMobileWrp}>
-              <BsTelephone
-                color="#dfff00
-"
-              />
-              <a href="tel:+38 098 749 70 66" className={style.carMobileTel}>
+              <a
+                href="tel:+38 098 749 70 66"
+                className={`${style.carMobileTel} app-btn-secondary`}
+              >
                 +38 098 749 70 66
               </a>
             </div>
             <div className={style.carMobileWrp}>
-              <BsTelephone
-                color="#dfff00
-"
-              />
-              <a href="tel:+38 096 556 50 00" className={style.carMobileTel}>
+              <a
+                href="tel:+38 096 556 50 00"
+                className={`${style.carMobileTel} app-btn-secondary`}
+              >
                 +38 096 556 50 00
               </a>
             </div>
           </div>
         </div>
-        <div>
+        <div className={style.contactCard}>
           <h2>Або залиште свій номер телефону, і ми вам перезвонимо</h2>
           <ContactUsForm />
         </div>

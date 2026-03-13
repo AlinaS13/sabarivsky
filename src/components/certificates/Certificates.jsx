@@ -6,9 +6,13 @@ import certificate4 from "../../assets/img/certificates/certificate-4-2-x.png";
 
 export const Certificates = () => {
   return (
-    <section className={style.certificatesContainer} id="certificates">
-      <p className={style.certificatesPreTitle}>Шлях до успіху/</p>
-      <h2 className={style.certificatesTitle}>Сертифікати та досягнення</h2>
+    <section className={style.certificatesContainer} id="certificates" data-reveal>
+      <div className={style.certificatesHeading}>
+        <span className="section-chip">Шлях до успіху</span>
+        <h2 className={`${style.certificatesTitle} section-title`}>
+          Сертифікати та досягнення
+        </h2>
+      </div>
       <div>
         <ul className={style.certificatesList}>
           <li className={style.certificatesItem}>

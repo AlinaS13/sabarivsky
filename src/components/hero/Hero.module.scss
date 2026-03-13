@@ -2,22 +2,48 @@
 @import "../../sass/variables";
 
 .heroContainer {
-  height: 510px;
-
-  background-repeat: no-repeat;
-  background-size: cover;
+  position: relative;
+  --hero-video-shift: 0px;
+  --hero-overlay-shift: 0px;
+  min-height: 620px;
+  margin: 28px 16px 80px;
+  border: 1px solid rgba(181, 197, 214, 0.16);
+  border-radius: 32px;
   overflow: hidden;
   background: rgba(0, 0, 0, 0.25);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.38);
+  @media screen and (max-width: 767px) {
+    min-height: 690px;
+    margin: 16px 12px 64px;
+    border-radius: 28px;
+  }
 
   @media screen and (min-width: $breakpoint-tablet) {
-    height: 590px;
-    margin-bottom: 100px;
+    min-height: 700px;
+    margin: 34px 32px 100px;
   }
   @media screen and (min-width: $breakpoint-desktop) {
     margin-bottom: 128px;
-    height: 664px;
+    min-height: 760px;
+    margin-right: 52px;
+    margin-left: 52px;
   }
 }
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  transform: translate3d(0, var(--hero-overlay-shift), 0);
+  background:
+    linear-gradient(
+      115deg,
+      rgba(4, 10, 18, 0.92) 18%,
+      rgba(6, 14, 25, 0.6) 48%,
+      rgba(5, 11, 20, 0.74) 100%
+    ),
+    radial-gradient(circle at 80% 24%, rgba(223, 255, 0, 0.14), transparent 22%);
+}
+
 .heroVideoWrp {
   position: absolute;
   top: 0;
@@ -25,101 +51,285 @@
   bottom: 0;
   left: 0;
   width: 100%;
-  height: 100vh;
+  height: 100%;
   overflow: hidden;
   z-index: -1;
-  video {
-    width: 100%;
-    height: 75%;
-    -o-object-fit: cover;
-    object-fit: cover;
-    @media screen and (min-width: $breakpoint-tablet) {
-      width: 100%;
-      height: 100%;
-    }
+}
+
+.heroVideo {
+  width: 100%;
+  height: 112%;
+  transform: translate3d(0, var(--hero-video-shift), 0) scale(1.08);
+  -o-object-fit: cover;
+  object-fit: cover;
+  will-change: transform;
+  transition: transform 180ms linear;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 32px;
+  padding: 82px 24px 28px;
+  @media screen and (max-width: 767px) {
+    gap: 22px;
+    padding: 74px 18px 20px;
+  }
+  @media screen and (min-width: $breakpoint-tablet) {
+    padding: 112px 48px 42px;
+  }
+  @media screen and (min-width: $breakpoint-desktop) {
+    grid-template-columns: minmax(0, 1.4fr) minmax(320px, 0.8fr);
+    align-items: end;
+    gap: 48px;
+    padding: 132px 64px 56px;
   }
 }
+
+.heroLead {
+  max-width: 760px;
+}
+
+.heroInlineMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.heroMetaBadge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(181, 197, 214, 0.14);
+  color: #dbe2ec;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
 .heroTitle {
   font-family: Montserrat;
-  font-size: 26px;
-  font-weight: 700;
-  line-height: 30px;
-  letter-spacing: -1px;
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 0.96;
+  letter-spacing: -2px;
   color: $mainTextColor;
-  padding-top: 85px;
-  padding-right: 32px;
-  padding-left: 32px;
-  margin-bottom: 16px;
+  margin-bottom: 18px;
+  @media screen and (max-width: 767px) {
+    font-size: 32px;
+    letter-spacing: -1.5px;
+    margin-bottom: 14px;
+  }
   @media screen and (min-width: $breakpoint-tablet) {
-    font-size: 60px;
-    font-weight: 700;
-    line-height: 70px;
-    letter-spacing: -2px;
-
-    padding-top: 125px;
-    padding-right: 64px;
-    padding-left: 64px;
+    font-size: 68px;
+    line-height: 0.94;
+    letter-spacing: -3px;
     margin-bottom: 24px;
   }
   @media screen and (min-width: $breakpoint-desktop) {
-    padding-top: 115px;
-
-    padding-left: 128px;
+    font-size: 88px;
   }
+}
+
+.heroAccent {
+  color: $mainAccentColor;
 }
 
 .heroText {
   font-family: Montserrat;
-  font-size: 14px;
+  max-width: 670px;
+  font-size: 15px;
   font-weight: 400;
-  line-height: 18px;
-  color: $mainTextColor;
-  padding-right: 32px;
-  padding-left: 32px;
+  line-height: 24px;
+  color: #dbe2ec;
   margin-bottom: 32px;
-  @media screen and (min-width: $breakpoint-tablet) {
-    font-size: 16px;
-    line-height: 24px;
-
-    padding-right: 263px;
-    padding-left: 64px;
-    margin-bottom: 48px;
+  @media screen and (max-width: 767px) {
+    font-size: 14px;
+    line-height: 22px;
+    margin-bottom: 22px;
   }
-  @media screen and (min-width: $breakpoint-desktop) {
-    padding-right: 711px;
-    padding-left: 128px;
+  @media screen and (min-width: $breakpoint-tablet) {
+    font-size: 18px;
+    line-height: 30px;
+    margin-bottom: 48px;
   }
 }
 .heroBtnWrp {
-  padding-left: 32px;
-  @media screen and (min-width: $breakpoint-tablet) {
-    padding-left: 64px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  @media screen and (max-width: 767px) {
+    display: grid;
+    gap: 10px;
   }
-  @media screen and (min-width: $breakpoint-desktop) {
-    padding-left: 128px;
+  @media screen and (min-width: $breakpoint-tablet) {
+    align-items: stretch;
   }
 }
 .heroBtn {
   font-family: Montserrat;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   outline: transparent;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 700;
   line-height: 18px;
-  color: $btnTextColor;
+  color: #09121f;
   background-color: $mainAccentColor;
   border: 1px solid transparent;
-  border-radius: 8px;
-  padding: 10px 20px;
+  border-radius: 999px;
+  min-width: 290px;
+  min-height: 58px;
+  padding: 14px 28px;
+  transition:
+    transform 250ms ease,
+    box-shadow 250ms ease,
+    border-color 250ms ease;
   &:hover,
   &:focus,
   &:active {
-    color: #fff;
-    box-shadow: 0 0 10px 0 $mainAccentColor inset, 0 0 20px 2px $mainAccentColor;
-    border: 3px solid $mainAccentColor;
+    box-shadow: 0 18px 40px rgba(223, 255, 0, 0.24);
+    border: 1px solid rgba(223, 255, 0, 0.35);
+    transform: translateY(-2px);
+  }
+  @media screen and (max-width: 767px) {
+    width: 100%;
+    min-height: 52px;
+    padding: 14px 18px;
   }
   @media screen and (min-width: $breakpoint-tablet) {
     font-size: 16px;
     line-height: 24px;
     padding: 16px 32px;
+  }
+}
+
+.heroBtnText {
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.heroGhostBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 58px;
+  min-width: 240px;
+  padding: 14px 28px;
+  border-radius: 999px;
+  border: 1px solid rgba(181, 197, 214, 0.22);
+  color: $mainTextColor;
+  background: rgba(255, 255, 255, 0.04);
+  transition:
+    transform 250ms ease,
+    border-color 250ms ease,
+    background-color 250ms ease;
+  &:hover,
+  &:focus {
+    transform: translateY(-2px);
+    border-color: rgba(223, 255, 0, 0.45);
+    background: rgba(223, 255, 0, 0.08);
+  }
+  @media screen and (max-width: 767px) {
+    width: 100%;
+    min-height: 52px;
+    padding: 14px 18px;
+  }
+}
+
+.heroGhostText {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+@media screen and (max-width: 767px) {
+  .heroBtn,
+  .heroGhostBtn {
+    justify-content: center;
+    width: 100%;
+    min-width: 100%;
+    min-height: 54px;
+    padding: 14px 18px;
+    box-sizing: border-box;
+  }
+
+  .heroBtnText,
+  .heroGhostText {
+    font-size: 14px;
+    text-align: center;
+  }
+}
+
+.heroStats {
+  display: grid;
+  gap: 14px;
+  align-self: end;
+  @media screen and (max-width: 767px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
+
+.heroStatCard {
+  padding: 18px 18px 20px;
+  border-radius: 22px;
+  background: rgba(6, 15, 26, 0.72);
+  border: 1px solid rgba(181, 197, 214, 0.14);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.2);
+  animation: heroFloat 8s ease-in-out infinite;
+  &:nth-child(2) {
+    animation-delay: 1.2s;
+  }
+  &:nth-child(3) {
+    animation-delay: 2.4s;
+  }
+  @media screen and (max-width: 767px) {
+    padding: 14px 14px 16px;
+    &:last-child {
+      grid-column: 1 / -1;
+    }
+  }
+}
+
+.heroStatValue {
+  display: block;
+  margin-bottom: 10px;
+  color: $mainAccentColor;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  @media screen and (max-width: 767px) {
+    font-size: 22px;
+  }
+}
+
+.heroStatLabel {
+  color: #dbe2ec;
+  font-size: 14px;
+  line-height: 1.55;
+  @media screen and (max-width: 767px) {
+    font-size: 12px;
+    line-height: 1.45;
+  }
+}
+
+@keyframes heroFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
   }
 }

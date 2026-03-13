@@ -2,9 +2,22 @@
 @import "../../sass/variables";
 
 .aboutContainer {
+  position: relative;
   margin-right: 16px;
   margin-left: 16px;
   margin-bottom: 60px;
+  padding: 26px;
+  border-radius: 30px;
+  background: linear-gradient(180deg, rgba(10, 20, 35, 0.9), rgba(6, 14, 24, 0.8));
+  border: 1px solid rgba(181, 197, 214, 0.12);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+  @media screen and (max-width: 767px) {
+    margin-right: 12px;
+    margin-left: 12px;
+    margin-bottom: 44px;
+    padding: 18px;
+    border-radius: 24px;
+  }
   @media screen and (min-width: $breakpoint-tablet) {
     margin-right: 32px;
     margin-left: 32px;
@@ -13,6 +26,7 @@
     align-items: center;
     gap: 32px;
     margin-bottom: 100px;
+    padding: 34px;
   }
   @media screen and (min-width: $breakpoint-desktop) {
     margin-right: 128px;
@@ -20,41 +34,37 @@
 
     gap: 64px;
     margin-bottom: 128px;
+    padding: 42px;
   }
 }
 
-.aboutPreTitle {
-  color: $secondaryTextColor;
-  font-size: 10px;
-  font-weight: 500;
-  line-height: 12px;
-  text-transform: uppercase;
-  margin-bottom: 6px;
-  @media screen and (min-width: $breakpoint-tablet) {
-    font-size: 14px;
-    line-height: 18px;
-  }
-  @media screen and (min-width: $breakpoint-desktop) {
-  }
+.aboutCopy {
+  flex: 1;
 }
+
 .aboutTitle {
   color: $mainTextColor;
   font-family: Montserrat;
-  font-size: 20px;
-  font-weight: 700;
-  line-height: 24px;
   margin-bottom: 24px;
-  @media screen and (min-width: $breakpoint-tablet) {
-    font-size: 40px;
-    line-height: 44px;
+}
+
+.aboutTextBox {
+  margin-bottom: 28px;
+  @media screen and (max-width: 767px) {
+    margin-bottom: 20px;
   }
 }
+
 .aboutText {
-  color: $mainTextColor;
+  color: #dbe2ec;
   font-family: Montserrat;
   font-size: 14px;
   font-weight: 400;
-  line-height: 18px;
+  line-height: 24px;
+  @media screen and (max-width: 767px) {
+    font-size: 13px;
+    line-height: 21px;
+  }
   &:first-of-type {
     margin-bottom: 16px;
   }
@@ -63,19 +73,62 @@
   }
   @media screen and (min-width: $breakpoint-tablet) {
     font-size: 16px;
-    line-height: 24px;
+    line-height: 28px;
   }
 }
+
+.aboutHighlights {
+  display: grid;
+  gap: 14px;
+  @media screen and (min-width: $breakpoint-tablet) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.highlightCard {
+  display: grid;
+  gap: 8px;
+  padding: 18px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(181, 197, 214, 0.12);
+  @media screen and (max-width: 767px) {
+    padding: 14px;
+    border-radius: 16px;
+  }
+  strong {
+    color: $mainTextColor;
+    font-size: 15px;
+  }
+  span {
+    color: $secondaryTextColor;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+}
+
+.aboutMedia {
+  position: relative;
+}
+
 .aboutImg {
   margin: 0;
   width: 100%;
-  height: auto;
-  border-radius: 8px;
+  min-height: 320px;
+  object-fit: cover;
+  border-radius: 24px;
+  border: 1px solid rgba(181, 197, 214, 0.14);
+  @media screen and (max-width: 767px) {
+    min-height: 240px;
+    border-radius: 18px;
+  }
   @media screen and (min-width: $breakpoint-tablet) {
     width: 358px;
+    min-height: 420px;
   }
   @media screen and (min-width: $breakpoint-desktop) {
     min-width: 523px;
+    min-height: 520px;
   }
 }
 

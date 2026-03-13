@@ -42,25 +42,10 @@
   width: 100%;
   font-family: Montserrat;
   outline: transparent;
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 18px;
-  color: $btnTextColor;
-  background-color: $mainAccentColor;
-  border: 1px solid transparent;
-  border-radius: 8px;
-  padding: 10px 20px;
   &:hover,
   &:focus,
   &:active {
-    color: #fff;
-    box-shadow: 0 0 10px 0 $mainAccentColor inset, 0 0 20px 2px $mainAccentColor;
-    border: 1px solid $mainAccentColor;
-  }
-  @media screen and (min-width: $breakpoint-tablet) {
-    font-size: 16px;
-    line-height: 24px;
-    padding: 16px 32px;
+    color: inherit;
   }
 }
 

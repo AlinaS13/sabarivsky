@@ -120,7 +120,7 @@ export const ContactUsForm = ({ onClick, isOpen }) => {
               type="submit"
               disabled={!isValid && !dirty}
               onClick={handleSubmit}
-              className={styles.contactUsSubmitBtn}
+              className={`${styles.contactUsSubmitBtn} app-btn app-btn-block`}
             >
               Надіслати
             </button>

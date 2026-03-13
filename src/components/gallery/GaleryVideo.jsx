@@ -8,6 +8,7 @@ export default function GaleryVideo(props) {
   return (
     <video
       className={style.galleryContent}
+      data-gallery-video="true"
       id={props.id}
       ref={videoRef}
       width="100%"

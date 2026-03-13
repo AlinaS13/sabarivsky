@@ -44,9 +44,9 @@ export const Advantages = () => {
         opacity: ".5",
       }}
     >
-      <section className={style.advantagesContainer} id="advantages">
-        <p className={style.advantagesPreTitle}>чому ми/</p>
-        <h2 className={style.advantagesTitle}>Наші переваги</h2>
+      <section className={style.advantagesContainer} id="advantages" data-reveal>
+        <span className="section-chip">Чому ми</span>
+        <h2 className={`${style.advantagesTitle} section-title`}>Наші переваги</h2>
         <div className={style.advantagesListWrp}>
           <ul className={style.advantagesList}>
             <li className={style.advantagesItem}>

@@ -45,9 +45,9 @@ export const Partners = () => {
         opacity: ".5",
       }}
     >
-      <section className={style.partnersContainer} id="partners">
-        <p className={style.partnersPreTitle}>Співпраця/</p>
-        <h2 className={style.partnersTitle}>Наші партнери</h2>
+      <section className={style.partnersContainer} id="partners" data-reveal>
+        <span className="section-chip">Співпраця</span>
+        <h2 className={`${style.partnersTitle} section-title`}>Наші партнери</h2>
         <div className={style.partnersListWrp}>
           <ul className={style.partnersList}>
             <li className={style.partnersItem}>

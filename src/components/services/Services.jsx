@@ -41,9 +41,13 @@ export const Services = () => {
             opacity: ".5",
           }}
         >
-          <section className={style.servicesContainer} id="services">
-            <p className={style.servicesPreTitle}>що ми пропонуємо/</p>
-            <h2 className={style.servicesTitle}>Послуги СТО під ключ</h2>
+          <section className={style.servicesContainer} id="services" data-reveal>
+            <span className="section-chip">Що ми пропонуємо</span>
+            <h2 className={`${style.servicesTitle} section-title`}>Послуги СТО під ключ</h2>
+            <p className={`${style.servicesIntro} section-copy`}>
+              Зібрали ключові напрямки сервісу в один чіткий цикл: від технічного
+              обслуговування до кузовного відновлення та авто з США.
+            </p>
             <div className={style.servicesListWrp}>
               <ul className={style.servicesList}>
                 <li className={style.servicesItem}>

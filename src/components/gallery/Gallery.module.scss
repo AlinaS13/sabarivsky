@@ -5,52 +5,133 @@
   margin-right: 16px;
   margin-left: 16px;
   margin-bottom: 60px;
+  padding: 26px;
+  border-radius: 32px;
+  background: linear-gradient(180deg, rgba(10, 20, 35, 0.88), rgba(8, 16, 29, 0.76));
+  border: 1px solid rgba(181, 197, 214, 0.12);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.18);
+  @media screen and (max-width: 767px) {
+    margin-right: 12px;
+    margin-left: 12px;
+    margin-bottom: 44px;
+    padding: 18px;
+    border-radius: 24px;
+  }
   @media screen and (min-width: $breakpoint-tablet) {
     margin-right: 32px;
     margin-left: 32px;
     min-height: 398px;
     margin-bottom: 100px;
+    padding: 34px;
   }
   @media screen and (min-width: $breakpoint-desktop) {
     margin-right: 128px;
     margin-left: 128px;
     min-height: 439px;
     margin-bottom: 128px;
+    padding: 42px;
   }
 }
 
-.galleryPreTitle {
-  color: $secondaryTextColor;
-  font-family: Montserrat;
-  font-size: 10px;
-  font-weight: 500;
-  line-height: 12px;
-  text-transform: uppercase;
-  margin-bottom: 6px;
-  @media screen and (min-width: $breakpoint-tablet) {
-    font-size: 14px;
-    line-height: 18px;
-  }
-  @media screen and (min-width: $breakpoint-desktop) {
+.galleryHeading {
+  margin-bottom: 28px;
+  @media screen and (max-width: 767px) {
+    margin-bottom: 18px;
   }
 }
+
 .galleryTitle {
   color: $mainTextColor;
-  font-family: Montserrat;
-  font-size: 20px;
-  font-weight: 700;
-  line-height: 24px;
-  margin-bottom: 24px;
-  @media screen and (min-width: $breakpoint-tablet) {
-    font-size: 40px;
-    line-height: 44px;
+  margin-bottom: 16px;
+}
+
+.galleryIntro {
+  max-width: 760px;
+}
+
+.gallerySliderShell {
+  position: relative;
+}
+
+.gallerySwiper {
+  overflow: visible;
+  padding-bottom: 54px;
+  @media screen and (max-width: 767px) {
+    padding-bottom: 42px;
   }
+}
+
+.gallerySlide {
+  height: auto;
+}
+
+.galleryCard {
+  overflow: hidden;
+  border-radius: 24px;
+  background: rgba(6, 15, 26, 0.9);
+  border: 1px solid rgba(181, 197, 214, 0.14);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.24);
+  transition:
+    transform 250ms ease,
+    border-color 250ms ease,
+    box-shadow 250ms ease;
+  @media screen and (max-width: 767px) {
+    border-radius: 18px;
+  }
+}
+
+.galleryCardActive {
+  transform: translateY(-6px);
+  border-color: rgba(223, 255, 0, 0.28);
+  box-shadow: 0 24px 54px rgba(0, 0, 0, 0.28);
 }
 
 .galleryContent {
   width: 100%;
-
+  aspect-ratio: 4 / 5;
   max-height: 100%;
-  border-radius: 16px;
-  border: 1px solid transparent;
+  object-fit: cover;
+  display: block;
+  border-bottom: 1px solid rgba(181, 197, 214, 0.12);
+  background: #09111d;
+}
+
+.galleryCaption {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px 16px;
+  @media screen and (max-width: 767px) {
+    gap: 10px;
+    padding: 12px;
+  }
+}
+
+.galleryIndex {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(223, 255, 0, 0.12);
+  color: $mainAccentColor;
+  font-size: 13px;
+  font-weight: 700;
+  @media screen and (max-width: 767px) {
+    min-width: 36px;
+    height: 36px;
+    font-size: 11px;
+  }
+}
+
+.galleryLabel {
+  color: $mainTextColor;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  @media screen and (max-width: 767px) {
+    font-size: 13px;
+    line-height: 1.4;
+  }
 }
