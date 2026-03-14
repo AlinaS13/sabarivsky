@@ -12,6 +12,14 @@
   overflow: hidden;
   background: rgba(0, 0, 0, 0.25);
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.38);
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 14px;
+    border: 1px solid rgba(214, 194, 165, 0.08);
+    border-radius: 24px;
+    pointer-events: none;
+  }
   @media screen and (max-width: 767px) {
     min-height: 690px;
     margin: 16px 12px 64px;
@@ -54,16 +62,27 @@
   height: 100%;
   overflow: hidden;
   z-index: -1;
+  &::after {
+    content: "";
+    position: absolute;
+    right: 6%;
+    bottom: 10%;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(240, 220, 186, 0.2), transparent 70%);
+    filter: blur(8px);
+  }
 }
 
 .heroVideo {
   width: 100%;
   height: 112%;
-  transform: translate3d(0, var(--hero-video-shift), 0) scale(1.08);
+  transform: translate3d(0, calc(var(--hero-video-shift) * 0.55), 0) scale(1.05);
   -o-object-fit: cover;
   object-fit: cover;
   will-change: transform;
-  transition: transform 180ms linear;
+  transition: transform 300ms linear;
 }
 
 .heroContent {
@@ -109,7 +128,7 @@
   color: #e3d6c3;
   font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
@@ -286,7 +305,7 @@
   border: 1px solid rgba(214, 194, 165, 0.14);
   backdrop-filter: blur(16px);
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.2);
-  animation: heroFloat 8s ease-in-out infinite;
+  animation: heroFloat 14s ease-in-out infinite;
   &:nth-child(2) {
     animation-delay: 1.2s;
   }
@@ -330,6 +349,6 @@
     transform: translateY(0);
   }
   50% {
-    transform: translateY(-8px);
+    transform: translateY(-2px);
   }
 }

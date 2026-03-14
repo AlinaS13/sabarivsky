@@ -76,14 +76,14 @@ export const Hero = () => {
             <span className={style.heroMetaBadge}>Під ключ</span>
           </div>
           <h1 className={style.heroTitle}>
-            Сервіс, який
-            <span className={style.heroAccent}> повертає авто</span> у форму
-            швидко, точно та з характером
+            Сервіс, якому
+            <span className={style.heroAccent}> довіряють</span>
+            <h2 className={style.heroTitle}>швидко, точно та якісно</h2>
           </h1>
           <p className={style.heroText}>
             Професійний автосервіс у Вінниці для кузовного ремонту, фарбування,
             технічного обслуговування та авто з США під ключ. Поєднуємо точність
-            процесу, сучасне обладнання та сильну команду майстрів.
+            процесу, сучасне обладнання та сильну команду професійних майстрів.
           </p>
           <div className={style.heroBtnWrp}>
             <button

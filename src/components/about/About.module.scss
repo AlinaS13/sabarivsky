@@ -8,9 +8,21 @@
   margin-bottom: 60px;
   padding: 26px;
   border-radius: 30px;
-  background: linear-gradient(180deg, rgba(24, 17, 12, 0.92), rgba(14, 10, 8, 0.84));
+  background: linear-gradient(
+    180deg,
+    rgba(24, 17, 12, 0.92),
+    rgba(14, 10, 8, 0.84)
+  );
   border: 1px solid rgba(214, 194, 165, 0.12);
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 14px;
+    border: 1px solid rgba(214, 194, 165, 0.08);
+    border-radius: 22px;
+    pointer-events: none;
+  }
   @media screen and (max-width: 767px) {
     margin-right: 12px;
     margin-left: 12px;
@@ -109,6 +121,21 @@
 
 .aboutMedia {
   position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    right: 18px;
+    bottom: 18px;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: radial-gradient(
+      circle,
+      rgba(240, 220, 186, 0.18),
+      transparent 72%
+    );
+    filter: blur(6px);
+  }
 }
 
 .aboutImg {
@@ -123,11 +150,11 @@
     border-radius: 18px;
   }
   @media screen and (min-width: $breakpoint-tablet) {
-    width: 358px;
+    width: 460px;
     min-height: 420px;
   }
   @media screen and (min-width: $breakpoint-desktop) {
-    min-width: 523px;
+    min-width: 650px;
     min-height: 520px;
   }
 }

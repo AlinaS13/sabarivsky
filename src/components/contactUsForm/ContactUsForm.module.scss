@@ -38,10 +38,40 @@
     }
   }
 }
+
+.contactUsLabel {
+  position: relative;
+  display: block;
+}
+
+.contactUsField {
+  transition:
+    border-color 200ms ease,
+    box-shadow 200ms ease,
+    color 200ms ease;
+}
+
+.error {
+  border-bottom-color: rgba(231, 74, 59, 0.9) !important;
+  box-shadow: 0 10px 24px rgba(231, 74, 59, 0.12);
+}
+
+.success {
+  border-bottom-color: rgba(214, 177, 113, 0.95) !important;
+  box-shadow: 0 10px 24px rgba(214, 177, 113, 0.12);
+}
+
 .contactUsSubmitBtn {
   width: 100%;
   font-family: Montserrat;
   outline: transparent;
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.72;
+    filter: grayscale(0.08);
+  }
+
   &:hover,
   &:focus,
   &:active {
@@ -51,9 +81,12 @@
 
 .errorMessage {
   position: absolute;
+  left: 0;
+  top: calc(100% + 4px);
   font-size: 8px;
   line-height: 1.5;
   color: #e74a3b;
+  letter-spacing: 0.02em;
   @media screen and (min-width: $breakpoint-tablet) {
     font-size: 14px;
     line-height: 1.5;
