@@ -49,7 +49,7 @@ export const Header = () => {
           target="_blank"
           rel="noopener noreferrer nofollow"
         >
-          <FaMapLocationDot color="#DFFF00" className={style.svgLocation} />
+          <FaMapLocationDot color="#d6b171" className={style.svgLocation} />
         </a>
         <button
           type="button"
@@ -65,14 +65,22 @@ export const Header = () => {
       </div>
 
       <ul className={style.headerContact}>
-        <li className={style.desktopStatus}>Професійне СТО та кузовний ремонт</li>
+        <li className={style.desktopStatus}>
+          Професійне СТО та кузовний ремонт
+        </li>
         <li>
-          <a href="tel:+38 098 749 70 66" className={`${style.headerTel} app-btn-secondary`}>
+          <a
+            href="tel:+38 098 749 70 66"
+            className={`${style.headerTel} app-btn-secondary`}
+          >
             +38 098 749 70 66
           </a>
         </li>
         <li>
-          <a href="tel:+38 096 556 50 00" className={`${style.headerTel} app-btn-secondary`}>
+          <a
+            href="tel:+38 096 556 50 00"
+            className={`${style.headerTel} app-btn-secondary`}
+          >
             +38 096 556 50 00
           </a>
         </li>
@@ -84,7 +92,7 @@ export const Header = () => {
             rel="noopener noreferrer nofollow"
           >
             <FaMapLocationDot
-              color="#DFFF00"
+              color="#d6b171"
               className={style.svgLocationTab}
             />
           </a>

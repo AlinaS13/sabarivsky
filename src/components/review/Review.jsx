@@ -44,7 +44,9 @@ export const Review = () => {
       <section className={style.reviewContainer} id="review" data-reveal>
         <div className={style.reviewHeading}>
           <span className="section-chip">Що про нас говорять</span>
-          <h2 className={`${style.reviewTitle} section-title`}>Відгуки клієнтів</h2>
+          <h2 className={`${style.reviewTitle} section-title`}>
+            Відгуки клієнтів
+          </h2>
         </div>
         <Swiper
           freeMode={true}
@@ -71,7 +73,7 @@ export const Review = () => {
             },
           }}
           style={{
-            "--swiper-pagination-color": "#DFFF00",
+            "--swiper-pagination-color": "#d6b171",
             "--swiper-pagination-bullet-inactive-color": "#B3B3B3",
             "--swiper-pagination-bullet-inactive-opacity": "1",
             "--swiper-pagination-bullet-size": "10px",

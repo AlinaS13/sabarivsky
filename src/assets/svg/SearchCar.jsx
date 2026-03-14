@@ -9,7 +9,7 @@ const SearchCar = (props) => (
     viewBox="0 0 250.993 250.993"
     style={{
       // enableBackground: "new 0 0 250.993 250.993",
-      fill: "#dfff00",
+      fill: "#d6b171",
     }}
     xmlSpace="preserve"
     {...props}

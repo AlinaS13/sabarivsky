@@ -1,7 +1,7 @@
 import * as React from "react";
 const LocationSVG = (props) => (
   <svg
-    fill="#DFFF00"
+    fill="#d6b171"
     width="20"
     height="20"
     id="Layer_1"

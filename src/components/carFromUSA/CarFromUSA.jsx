@@ -31,7 +31,11 @@ export const CarFromUSA = () => {
         <ul className={style.advantagesList}>
           <li className={style.advantagesItem}>
             <div className={style.advantagesItemWrp}>
-              <SearchCar className={style.advantagesSvg} />
+              <SearchCar
+                className={style.advantagesSvg}
+                color="#d6b171
+"
+              />
               <p className={style.advantagesText}>Підбір автомобіля</p>
             </div>
             <p className={style.advantagesDescription}>
@@ -42,7 +46,7 @@ export const CarFromUSA = () => {
           <li className={style.advantagesItem}>
             <div className={style.advantagesItemWrp}>
               <IoSettingsSharp
-                color="#dfff00
+                color="#d6b171
 "
                 className={style.advantagesSvg}
               />
@@ -58,7 +62,7 @@ export const CarFromUSA = () => {
           <li className={style.advantagesItem}>
             <div className={style.advantagesItemWrp}>
               <RiAuctionFill
-                color="#dfff00
+                color="#d6b171
 "
                 className={style.advantagesSvg}
               />
@@ -77,7 +81,7 @@ export const CarFromUSA = () => {
           <li className={style.advantagesItem}>
             <div className={style.advantagesItemWrp}>
               <FaSackDollar
-                color="#dfff00
+                color="#d6b171
 "
                 className={style.advantagesSvg}
               />
@@ -95,7 +99,7 @@ export const CarFromUSA = () => {
           <li className={style.advantagesItem}>
             <div className={style.advantagesItemWrp}>
               <GiCargoShip
-                color="#dfff00
+                color="#d6b171
 "
                 className={style.advantagesSvg}
               />
@@ -113,7 +117,7 @@ export const CarFromUSA = () => {
           <li className={style.advantagesItem}>
             <div className={style.advantagesItemWrp}>
               <BsClipboard2CheckFill
-                color="#dfff00
+                color="#d6b171
 "
                 className={style.advantagesSvg}
               />
@@ -153,6 +157,10 @@ export const CarFromUSA = () => {
           <h2>Зателефонуйте нам та отримайте детальну консультацію</h2>
           <div className={style.carMobileTelWrp}>
             <div className={style.carMobileWrp}>
+              <BsTelephone
+                color="#d6b171
+"
+              />
               <a
                 href="tel:+38 098 749 70 66"
                 className={`${style.carMobileTel} app-btn-secondary`}
@@ -161,6 +169,10 @@ export const CarFromUSA = () => {
               </a>
             </div>
             <div className={style.carMobileWrp}>
+              <BsTelephone
+                color="#d6b171
+"
+              />
               <a
                 href="tel:+38 096 556 50 00"
                 className={`${style.carMobileTel} app-btn-secondary`}
