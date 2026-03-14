@@ -8,8 +8,8 @@
   margin-bottom: 60px;
   padding: 26px;
   border-radius: 30px;
-  background: linear-gradient(180deg, rgba(10, 20, 35, 0.9), rgba(6, 14, 24, 0.8));
-  border: 1px solid rgba(181, 197, 214, 0.12);
+  background: linear-gradient(180deg, rgba(24, 17, 12, 0.92), rgba(14, 10, 8, 0.84));
+  border: 1px solid rgba(214, 194, 165, 0.12);
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
   @media screen and (max-width: 767px) {
     margin-right: 12px;
@@ -56,7 +56,7 @@
 }
 
 .aboutText {
-  color: #dbe2ec;
+  color: #d7cab8;
   font-family: Montserrat;
   font-size: 14px;
   font-weight: 400;
@@ -90,8 +90,8 @@
   gap: 8px;
   padding: 18px;
   border-radius: 20px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(181, 197, 214, 0.12);
+  background: rgba(255, 244, 227, 0.04);
+  border: 1px solid rgba(214, 194, 165, 0.12);
   @media screen and (max-width: 767px) {
     padding: 14px;
     border-radius: 16px;
@@ -101,7 +101,7 @@
     font-size: 15px;
   }
   span {
-    color: $secondaryTextColor;
+    color: #bcae98;
     font-size: 13px;
     line-height: 1.6;
   }
@@ -117,7 +117,7 @@
   min-height: 320px;
   object-fit: cover;
   border-radius: 24px;
-  border: 1px solid rgba(181, 197, 214, 0.14);
+  border: 1px solid rgba(214, 194, 165, 0.14);
   @media screen and (max-width: 767px) {
     min-height: 240px;
     border-radius: 18px;

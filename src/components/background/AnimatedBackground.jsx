@@ -22,13 +22,13 @@ const particleOptions = {
       },
     },
     color: {
-      value: ["#dfff00", "#89a6ff", "#ff9a3d"],
+      value: ["#d6b171", "#f1dfbe", "#8b6a43"],
     },
     links: {
       enable: true,
       distance: 145,
-      color: "#31445f",
-      opacity: 0.28,
+      color: "#5a4630",
+      opacity: 0.22,
       width: 1,
     },
     move: {
